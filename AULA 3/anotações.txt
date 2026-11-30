@@ -1,0 +1,19 @@
+ESTRUTURA CONDICIONAL 
+
+IF / ELSE - UMA CONDIÇÃO 
+: ENCERRA O TESTE (ENTAO TEM QUE USAR APOS O NUMERO A SER EXECUTADO
+PARA ISSO, O PRINT TEM QUE ESTAR ESPAÇADOS POR 4 ESPAÇOS. 
+
+% = divisao / resto 
+
+alt shift seta = duplicar linha 
+
+:.1f = uma casa decimal 
+
+:.2f = duas casas decimais 
+
+no ternario nao tem elif 
+
+:g = ignora casas decimais 
+
+ 
