@@ -1,0 +1,2 @@
+
+    if condicao != "S/s":

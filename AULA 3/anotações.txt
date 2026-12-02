@@ -4,8 +4,8 @@ IF / ELSE - UMA CONDIÇÃO
 : ENCERRA O TESTE (ENTAO TEM QUE USAR APOS O NUMERO A SER EXECUTADO
 PARA ISSO, O PRINT TEM QUE ESTAR ESPAÇADOS POR 4 ESPAÇOS. 
 
-% = divisao / resto 
-
+% = resto
+/ = divisao 
 alt shift seta = duplicar linha 
 
 :.1f = uma casa decimal 
@@ -16,4 +16,20 @@ no ternario nao tem elif
 
 :g = ignora casas decimais 
 
+print(numeros[::1]) = imprimir de tras pra frente
+
+
+
+.strip() = remove espaços em branco do inicio e fim de uma string
+
+https://judge.beecrowd.com/pt/login
+Site com muitos exercícios de todos os níveis.
+
+site: python tutor
+https://pythontutor.com/visualize.html#mode=display
+
+IF/ELSE: se isso, faça aquilo; senão, faça outra coisa.
+FOR: para cada elemento ou quantidade de repetições.
+WHILE: enquanto uma condição for verdadeira, continue.
+TERNÁRIO: decisão simples e curta.
  
