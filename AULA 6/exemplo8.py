@@ -1,12 +1,10 @@
-frutas = ["morango","tangerina","abacaxi","uva"]
+paises = ["Brasil", "França", "Alemanha", "Irã", "Chile"]
 
+pais = input("Digite o nome do pais")
 
-#len retorna ao tamanho da lista, quantos elementos tem na lista
-
-for i in range(len(frutas)):
-    print(i, frutas[i])
-
-
-#usando o enumerate
-for indice, fruta in enumerate(frutas):
-    print(indice, fruta)
+for i in paises: 
+    if pais.lower() == i.lower():
+        print ("Pais encontrado")
+        break
+else: 
+    print("Pais não encontrado")
