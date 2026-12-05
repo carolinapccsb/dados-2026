@@ -18,6 +18,19 @@ no ternario nao tem elif
 
 print(numeros[::1]) = imprimir de tras pra frente
 
+= atribui
+
+== compara
+
+append() = adiciona (mas precisa colocar um parametro/variavel)
+
+::-1 = inverte
+
+range() = percorrer a lista (indicar o tamanho)
+
+
+
+
 
 
 .strip() = remove espaços em branco do inicio e fim de uma string
