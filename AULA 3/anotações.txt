@@ -41,8 +41,9 @@ Site com muitos exercícios de todos os níveis.
 site: python tutor
 https://pythontutor.com/visualize.html#mode=display
 
-IF/ELSE: se isso, faça aquilo; senão, faça outra coisa.
-FOR: para cada elemento ou quantidade de repetições.
-WHILE: enquanto uma condição for verdadeira, continue.
-TERNÁRIO: decisão simples e curta.
+IF/ELSE: se isso, faça aquilo; senão, faça outra coisa. = estrutura de condição
+FOR: para cada elemento ou quantidade de repetições. = estrutura de repetição
+WHILE: enquanto uma condição for atendida, continue. = estrutura de repetição
+TERNÁRIO: decisão simples e curta. = estrutura de condição
+TRY/EXCEPT: tente = estrutura de erro e pode ser usada dentro do while, for, if
  
